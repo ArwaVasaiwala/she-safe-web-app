@@ -1,0 +1,231 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/*BODY STYLE*/
+body {
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #F0F6FB; 
+    display: flex;
+    flex-direction: column;
+}
+
+/*HEADER*/
+header {
+    background-color: #ce2b8d; 
+    color: rgb(9, 8, 8);
+    padding: 15px;
+    text-align: center;
+}
+
+/*NAVIGATION*/
+nav a {
+    color: rgb(7, 4, 6);
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*MAIN SECTION*/
+main {
+    padding: 20px;
+    text-align: center;
+    flex: 1;
+}
+
+/*SOS BUTTON*/
+#sos-button {
+    background-color: #D62828; 
+    color: white;
+    font-size: 22px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#sos-button:hover {
+    background-color: #B71C1C;
+}
+
+/*EMERGENCY NUMBERS CARD*/
+#emergency-numbers {
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    width: 50%;
+    border-radius: 8px;
+    border-left: 6px solid #ce2b8d;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/*FOOTER*/
+footer {
+    background-color: #333; 
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/*SAFETY PAGE STYLE*/
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: white;
+    margin: 10px auto;
+    padding: 12px;
+    width: 60%;
+    border-left: 5px solid #ce2b8d;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: left;
+    font-size: 16px;
+}
+
+/*HELPLINE PAGE STYLE*/
+
+main p {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+main a {
+    color: #ce2b8d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+/*CONTACT PAGE STYLE*/
+
+form {
+    background-color: white;
+    width: 40%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    border-top: 5px solid #ce2b8d;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 90%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* CONTACT BUTTON */
+button {
+    background-color: #ce2b8d;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ce2b8d;
+}
+
+/*LOGIN & REGISTER PAGE*/
+
+.container {
+    background-color: white;
+    width: 40%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 8px;
+    border-top: 5px solid #ce2b8d;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.form-title {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 95%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.message {
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.form-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-link a {
+    color: #ce2b8d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-link a:hover {
+    text-decoration: underline;
+}
+
+.auth-button {
+    color: rgb(7, 4, 6);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.auth-button:hover {
+    text-decoration: underline;
+}
